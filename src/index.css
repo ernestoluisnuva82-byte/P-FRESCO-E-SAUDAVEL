@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300..800;1,300..800&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Lora", Georgia, ui-serif, serif;
+  
+  --color-brand-primary: #064e3b; /* Deep cozy forest green */
+  --color-brand-mint: #f0fdf4; /* Light fresh mint garden shade */
+  --color-brand-sage-dark: #047857; /* Soothing leaf green */
+  --color-brand-teal: #059669; /* Dynamic emerald-teal accent */
+  --color-brand-warm-sand: #fafaf5; /* Earthy sand cream color for extreme warmth and comfort */
+}
+
+/* Custom scrollbars and styling for the interactive sales application */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #a7f3d0;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #059669;
+}

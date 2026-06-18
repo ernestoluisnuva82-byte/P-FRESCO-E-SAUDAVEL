@@ -1,0 +1,6 @@
+{
+  "name": "Pé Fresco",
+  "description": "Página de vendas responsiva e acolhedora para o método definitivo de combate ao mau odor nos pés.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
